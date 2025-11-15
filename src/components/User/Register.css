@@ -1,0 +1,129 @@
+.auth-container {
+  height: 100vh;
+  background-image: url('../../assets/images/1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Nunito Sans', sans-serif;
+  position: relative;
+}
+
+.auth-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(250, 248, 247, 0.3);
+  z-index: 1;
+}
+
+.auth-box {
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 40px;
+  width: 350px;
+  border-radius: 0px;
+  box-shadow: 0 25px 75px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  border: 1px solid rgba(246, 241, 240, 0.5);
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(15px);
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(189, 148, 90, 0.1);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 16px auto;
+  box-shadow: 0 2px 5px rgba(189, 148, 90, 0.1);
+  border: 1px solid rgba(189, 148, 90, 0.2);
+}
+
+.lock-icon {
+  font-size: 28px;
+  color: #BD945A;
+}
+
+.auth-box h3 {
+  margin-bottom: 20px;
+  color: #000;
+  font-weight: 500;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ececec;
+  border-radius: 0px;
+  outline: none;
+  font-size: 15px;
+  font-family: 'Nunito Sans', sans-serif;
+  background-color: #fff;
+  color: #000;
+  transition: all 0.3s;
+}
+
+.auth-box input:focus {
+  border: 1px solid #BD945A;
+  box-shadow: 0 0 5px rgba(189, 148, 90, 0.2);
+}
+
+.auth-box input::placeholder {
+  color: #888;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 15px 30px;
+  background-color: #BD945A;
+  color: #fff;
+  border: 1px solid #BD945A;
+  border-radius: 0px;
+  font-weight: 400;
+  font-size: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: 'Nunito Sans', sans-serif;
+  transition: all 0.5s;
+  position: relative;
+}
+
+.auth-box button:hover {
+  background-color: transparent;
+  color: #000;
+  border: 1px solid #BD945A;
+}
+
+.note {
+  font-size: 15px;
+  margin-top: 15px;
+  color: #888;
+  font-family: 'Nunito Sans', sans-serif;
+  line-height: 1.75em;
+}
+
+.note a {
+  color: #BD945A;
+  text-decoration: none;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.note a:hover {
+  color: #000;
+  border-bottom: 1px solid #BD945A;
+}
